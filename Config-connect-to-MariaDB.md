@@ -6,7 +6,7 @@ In direct you see 3 config of 3 environment:<br>
 * system_sta.php apply for staging
 * system_dev.php apply for development
 * system_migration.php apply for migration DB
-(Update runtime for environment in here: )
+(Update runtime for environment in here: https://github.com/8bitbase/phalcon-lcd-cms/wiki/Set-runtime-environment)
 
 2. 👣Content of config:
 ```
