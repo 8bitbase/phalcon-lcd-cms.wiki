@@ -24,8 +24,8 @@ Developer can use to develop powerful applications with low server consumption a
 * MySQL, MariaDB,... (Phalcon framework support)
 
 ### 🚅Agenda
-1. How to config Lcd CMS on Nginx
-2. How to config Lcd CMS on Apache
-3. How to config connect to MariaDB
-4. How to use migration Phalcon to run Lcd CMS
+1. [How to config Lcd CMS on Nginx](https://github.com/8bitbase/phalcon-lcd-cms/wiki/Config-Lcd-CMS-on-Nginx)
+2. [How to config Lcd CMS on Apache](#)
+3. [How to config connect to MariaDB](#)
+4. [How to use migration Phalcon to run Lcd CMS](#)
 
